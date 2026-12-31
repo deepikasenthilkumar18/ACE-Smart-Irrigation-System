@@ -1,0 +1,2 @@
+Method,Threshold (Ohm),Accuracy,True Negatives,False Positives,False Negatives,True Positives
+Soil Resistance Threshold,500,1.0,471,0,0,994
